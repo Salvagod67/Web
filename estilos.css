@@ -1,0 +1,156 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+    color: #222222;
+    margin: 0;
+    padding: 0;
+}
+
+/* Menu de navegacion y submenu */
+.menu {
+    background-color: #1f2937;
+    padding: 0;
+    margin: 0;
+}
+
+.menu ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.menu > ul > li {
+    display: inline-block;
+    position: relative;
+}
+
+.menu a {
+    display: block;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 12px 14px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.menu a:hover {
+    background-color: #2563eb;
+}
+
+.menu .submenu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #111827;
+    min-width: 165px;
+    z-index: 100;
+}
+
+.menu li:hover .submenu {
+    display: block;
+}
+
+.menu .submenu li {
+    display: block;
+}
+
+/* Contenedor principal */
+.caja {
+    width: 85%;
+    max-width: 920px;
+    margin: 20px auto;
+    background-color: #ffffff;
+    padding: 25px;
+    border: 1px solid #cccccc;
+}
+
+/* Encabezados y parrafos */
+h1 {
+    font-family: Georgia, serif;
+    font-size: 30px;
+    color: #111827;
+    text-align: center;
+}
+
+h2 {
+    font-family: Verdana, sans-serif;
+    font-size: 22px;
+    color: #1d4ed8;
+}
+
+h3 {
+    font-size: 18px;
+    color: #374151;
+}
+
+p {
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+hr {
+    border: 1px solid #d1d5db;
+    margin: 20px 0;
+}
+
+/* Imagenes con borde y referencia */
+.foto {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.foto img {
+    width: 300px;
+    border: 3px solid #1f2937;
+    padding: 3px;
+}
+
+.referencia {
+    font-size: 13px;
+    color: #555555;
+    margin-top: 5px;
+}
+
+/* Tablas */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 15px 0;
+}
+
+th, td {
+    border: 1px solid #9ca3af;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #1f2937;
+    color: #ffffff;
+}
+
+/* Marquesina */
+.marquesina {
+    background-color: #fef3c7;
+    color: #92400e;
+    padding: 8px;
+    font-weight: bold;
+    border: 1px solid #f59e0b;
+    margin-bottom: 15px;
+}
+
+/* Colores por emocion */
+.fondo-celos { background-color: #fee2e2; }
+.fondo-culpa { background-color: #dbeafe; }
+.fondo-verguenza { background-color: #f3e8ff; }
+.fondo-frustracion { background-color: #ffedd5; }
+
+.pie {
+    text-align: center;
+    background-color: #1f2937;
+    color: #ffffff;
+    padding: 12px;
+    font-size: 13px;
+    margin-top: 30px;
+}

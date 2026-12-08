@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de Evaluaci&oacute;n &mdash; Las emociones</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<div class="menu">
+    <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="introduce.html">Introducci&oacute;n</a></li>
+        <li>
+            <a href="contenido1.html">Emociones &#9662;</a>
+            <ul class="submenu">
+                <li><a href="contenido.1.html">Celos</a></li>
+                <li><a href="contenido2.html">Culpa</a></li>
+                <li><a href="contenido3.html">Verg&uuml;enza</a></li>
+                <li><a href="contenido4.html">Frustraci&oacute;n</a></li>
+            </ul>
+        </li>
+        <li><a href="conclusión.html">Conclusi&oacute;n</a></li>
+        <li><a href="biblio.html">Bibliograf&iacute;a</a></li>
+        <li><a href="opinion.html">Opini&oacute;n</a></li>
+        <li><a href="formulario.html">Formulario</a></li>
+    </ul>
+</div>
+
+<div class="caja">
+    <h1>Formulario de Evaluaci&oacute;n</h1>
+    <p>Eval&uacute;a el contenido y el dise&ntilde;o de nuestro sitio web sobre <strong>Las emociones: caracter&iacute;sticas y sensaciones</strong> (Equipo 8).</p>
+
+    <hr>
+
+    <form action="https://formspree.io/f/xvkrpbbj" method="POST">
+        <input type="hidden" name="_subject" value="Nueva evaluaci&oacute;n - Proyecto Web Equipo 8 (CETIS 54)">
+        <input type="hidden" name="_captcha" value="false">
+
+        <label for="nombre">Nombre:</label><br>
+        <input type="text" id="nombre" name="nombre" required style="width: 100%; padding: 8px; margin-bottom: 12px;"><br>
+
+        <label for="correo">Correo electr&oacute;nico:</label><br>
+        <input type="email" id="correo" name="correo" required style="width: 100%; padding: 8px; margin-bottom: 12px;"><br>
+
+        <label for="calificacion">Calificaci&oacute;n general del sitio y contenido:</label><br>
+        <select id="calificacion" name="calificacion" style="width: 100%; padding: 8px; margin-bottom: 12px;">
+            <option value="10 - Excelente">10 - Excelente</option>
+            <option value="9 - Muy bueno">9 - Muy bueno</option>
+            <option value="8 - Bueno">8 - Bueno</option>
+            <option value="7 - Regular">7 - Regular</option>
+        </select><br>
+
+        <label for="emocion">Emoci&oacute;n mejor explicada:</label><br>
+        <select id="emocion" name="emocion" style="width: 100%; padding: 8px; margin-bottom: 12px;">
+            <option value="Celos">Celos (pp. 30-33)</option>
+            <option value="Culpa">Culpa (pp. 34-36)</option>
+            <option value="Verguenza">Verg&uuml;enza (pp. 37-39)</option>
+            <option value="Frustracion">Frustraci&oacute;n (pp. 40-43)</option>
+        </select><br>
+
+        <label for="comentarios">Comentarios o sugerencias:</label><br>
+        <textarea id="comentarios" name="comentarios" rows="4" required style="width: 100%; padding: 8px; margin-bottom: 12px;"></textarea><br>
+
+        <button type="submit" style="background-color: #1d4ed8; color: #ffffff; padding: 10px 18px; border: none; font-size: 15px; cursor: pointer;">
+            Enviar evaluaci&oacute;n
+        </button>
+    </form>
+</div>
+
+<div class="pie">
+    CETIS 54 &mdash; Equipo 8 | Formulario
+</div>
+
+</body>
+</html>
